@@ -1,6 +1,6 @@
 # Hola, soy Juan Nicolas Flores Delgado 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=4000&pause=1000&color=2F81F7&center=false&vCenter=false&width=940&lines=Full+Stack+Developer+%7C+Real-Time+Systems+Enthusiast;Arquitectura+Escalable+%7C+Mobile+%26+Web)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=4000&pause=1000&color=2F81F7&center=false&vCenter=false&width=940&lines=Full+Stack+Developer+%7C+Game+Developer;Laravel+%7C+React+%7C+Godot+%7C+Arquitectura+Limpia)](https://git.io/typing-svg)
 
 ---
 
@@ -10,14 +10,14 @@
 
 ## 🚀 Sobre Mí
 
-Soy un desarrollador apasionado por construir **soluciones completas y escalables**, desde la base de datos hasta la interfaz de usuario. Me especializo en crear arquitecturas limpias y sistemas en tiempo real que funcionan sin problemas tanto en la web como en dispositivos móviles.
+Soy Ingeniero de Sistemas con experiencia práctica en desarrollo Full Stack. Construyo aplicaciones web completas, desde el backend con Laravel hasta el frontend con React, cuidando siempre la arquitectura y la mantenibilidad del código. Además, complemento mi perfil con formación autodidacta en desarrollo de videojuegos, trabajando con Godot y Blender en proyectos personales.
 
-🔥 **Actualmente disponible y buscando activamente nuevas oportunidades laborales.**
+🔥 **Disponible para nuevas oportunidades laborales. Busco un equipo donde pueda aportar soluciones de software y seguir creciendo como desarrollador.**
 
-### 🎯 Enfoque Principal
-*   💡 **Arquitectura Limpia:** Desarrollo de software mantenible y escalable.
-*   ⚡ **Tiempo Real:** Experiencia profunda con WebSockets y Socket.IO.
-*   📱 **Multiplataforma:** Apps nativas e híbridas (Flutter, React Native, MAUI).
+### 🎯 Lo que me define
+*   🧩 **Full Stack real**: manejo tanto el backend (Laravel, ASP.NET, Django) como el frontend (React, Astro, Angular).
+*   📚 **Aprendizaje continuo**: todas mis habilidades en videojuegos las he adquirido por mi cuenta, y cada día sumo nuevas tecnologías.
+*   💪 **Responsabilidad y persistencia**: entrego a tiempo, incluso cuando los requisitos cambian; no dejo un problema sin resolver.
 
 ---
 
@@ -29,43 +29,31 @@ Soy un desarrollador apasionado por construir **soluciones completas y escalable
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 🖥️ Frontend & Mobile
+### 🖥️ Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![MAUI](https://img.shields.io/badge/MAUI-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 
-### ⚙️ Backend & DB
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+### ⚙️ Backend & Bases de Datos
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Filament](https://img.shields.io/badge/filament-%23FDAE4B.svg?style=for-the-badge&logo=filament&logoColor=black)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Filament](https://img.shields.io/badge/filament-%23FDAE4B.svg?style=for-the-badge&logo=filament&logoColor=black&logoSize=auto)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 
-### 🛠 Herramientas & Otros
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=websocket&logoColor=white)
+### 🛠 Herramientas & Game Dev
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
-![Hexo](https://img.shields.io/badge/Hexo-0E83CD?style=for-the-badge&logo=hexo&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 
 ---
 
@@ -82,34 +70,70 @@ Soy un desarrollador apasionado por construir **soluciones completas y escalable
 
 ## 🏆 Proyectos Destacados
 
-Añade aquí tus 3 mejores proyectos. Esto es lo que más mira la gente.
+Estos son los proyectos que mejor representan mi trabajo hasta ahora:
 
-<!-- Ejemplo de tarjeta de proyecto -->
-<a href="#">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats" />
-</a>
-<a href="#">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=git-master" />
-</a>
+### 📊 Digital Labor Gap — BI Strategy  
+*Proyecto académico grupal de Business Intelligence (Equipo de 5). Mi rol: Líder de Transformación (Silver Layer).*
+
+[![Repo](https://img.shields.io/badge/Repo-GitHub-black?style=for-the-badge&logo=github)](https://github.com/Juan7139nf/brecha-digital-bi)  [![Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)](https://brecha-digital-bolivia-bi.streamlit.app/)
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)](https://www.microsoft.com/sql-server)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat&logo=groq&logoColor=white)](https://groq.com/)
+[![Adzuna API](https://img.shields.io/badge/Adzuna_API-FF6600?style=flat&logo=briefcase&logoColor=white)](https://www.adzuna.com/)
+
+Pipeline ELT completo que integra datos académicos con ofertas de empleo reales para medir la brecha de habilidades digitales en la educación técnica boliviana. Incluye extracción de skills con IA (LLaMA 3.1), KPIs interactivos, y un asistente conversacional. Desplegado en Streamlit Cloud.
+
+### 🌄 Turismo Tarija — Plataforma Web de Información Turística
+*Proyecto académico grupal (Api con Pastel). Mi rol: Desarrollo Backend y API REST.*
+
+[![Repo](https://img.shields.io/badge/Repo-GitHub-black?style=for-the-badge&logo=github)](https://github.com/Juan7139nf/proyecto_turismo_tarija)  [![Demo](https://img.shields.io/badge/Live_Demo-Disponible-success?style=for-the-badge&logo=laravel)](https://apiconpastel.infinityfreeapp.com/)
+
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)](https://laravel.com/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
+[![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat)](#)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)](https://www.php.net/)
+
+Aplicación web desarrollada para demostrar una arquitectura **Full Stack** desacoplada utilizando **Laravel** como backend y **React** como frontend, comunicados mediante una **API REST**. El proyecto centraliza información turística de Tarija y sirvió como práctica de integración entre cliente, servidor y base de datos en un entorno colaborativo.
+
+**Mi contribución:** desarrollo del backend, implementación de la API REST, lógica de negocio, integración con la base de datos y soporte para la comunicación con el frontend desarrollado en React.
+
+### 🤖 CH-25 — 3D Survival Game
+*Proyecto personal de desarrollo de videojuegos. Mi rol: Diseño, programación y desarrollo completo.*
+
+[![Repo](https://img.shields.io/badge/Repo-GitHub-black?style=for-the-badge&logo=github)](https://github.com/Juan7139nf/CH-25)
+[![Download](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://github.com/Juan7139nf/Game_ch_25/releases/latest)
+
+[![Godot](https://img.shields.io/badge/Godot_4.4-478CBF?style=flat&logo=godot-engine&logoColor=white)](https://godotengine.org/)
+[![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat&logo=godot-engine&logoColor=white)](https://docs.godotengine.org/)
+[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white)](https://www.blender.org/)
+[![Voxel Art](https://img.shields.io/badge/Voxel_Art-8BC34A?style=flat)](#)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/)
+
+Juego de supervivencia en **3D** desarrollado con **Godot 4.4**, donde el jugador controla un robot de combate que debe sobrevivir a oleadas de enemigos kamikaze en un escenario con estética **Voxel Art**. El proyecto fue creado para profundizar en el desarrollo de videojuegos, implementando sistemas de movimiento, combate, inteligencia artificial, animaciones y gestión del estado del juego.
+
+**Mi contribución:** desarrollo completo del proyecto, incluyendo programación en **GDScript**, implementación de la IA de los enemigos, sistema de disparo, gestión de fases, puntuación, interfaz de usuario, efectos visuales y organización de la arquitectura del proyecto.
 
 ---
 
 ## 🤝 Conecta conmigo
 
-Si buscas un desarrollador Full Stack versátil para Backend, Frontend o Apps en tiempo real, ¡hablemos!
+Si buscas un desarrollador Full Stack versátil, con capacidad de adaptación y muchas ganas de crecer, ¡hablemos!
 
 <div align="center">
   
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Nicolas_Flores-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/TU_USUARIO_LINKEDIN/)
-[![Gmail](https://img.shields.io/badge/Gmail-TU_CORREO-red?style=for-the-badge&logo=gmail)](mailto:tu_correo@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-59173495284-green?style=for-the-badge&logo=whatsapp)](https://wa.me/59173495284)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visitar-purple?style=for-the-badge&logo=google-chrome)](https://tu-portfolio.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-juan--flores--fs-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/juan-flores-fs/)
+[![Gmail](https://img.shields.io/badge/Gmail-juanerrors.nothing@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:juanerrors.nothing@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+59173495284-green?style=for-the-badge&logo=whatsapp)](https://wa.me/59173495284)
+[![GitHub](https://img.shields.io/badge/GitHub-Juan7139nf-black?style=for-the-badge&logo=github)](https://github.com/Juan7139nf)
 
 </div>
 
 ---
 
-### ⚡ Lo que me diferencia
-*   **Versatilidad Total:** Capacidad de moverse fluidamente entre Frontend, Backend y Mobile.
-*   **Mentalidad de Producto:** No solo escribo código, resuelvo problemas de negocio.
-*   **Adaptabilidad:** Aprendizaje rápido de nuevas tecnologías y arquitecturas.
+### ⚡ Por qué trabajarías conmigo
+*   **Full Stack sin atajos**: manejo toda la ruta de una aplicación, desde la base de datos hasta la interfaz.
+*   **Mentalidad práctica**: resuelvo problemas reales, entrego a tiempo y me adapto a los cambios.
+*   **Autodidacta motivado**: aprendo lo que haga falta para sacar el proyecto adelante, como hago con el desarrollo de videojuegos.
